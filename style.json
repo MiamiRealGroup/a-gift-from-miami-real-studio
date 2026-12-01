@@ -1,0 +1,22 @@
+{
+ "_help": "YOUR house style. The tools read this file. Leave a value null until you have decided it with your host; the matching check then reports 'not verified' instead of passing. Every change here should also get a dated entry in PREFERENCES.md.",
+ "project_name": "AI EDITOR",
+ "languages": {"en": "ENGLISH"},
+ "look_lut": null,
+ "_look_lut": "File name in luts/ (a .cube or .dctl) applied to color node 1 of every A-roll clip, e.g. \"my_look.cube\". null = no look applied.",
+ "look_lut_deps": [],
+ "_look_lut_deps": "Other files in luts/ the look needs next to it (e.g. a .cube that your .dctl loads).",
+ "punch_in": {"ZoomX": 1.12, "ZoomY": 1.12, "Tilt": 0.0},
+ "_punch_in": "Transform used for the 'tight' framing on alternate cuts. Tilt moves the picture up/down so the face stays framed.",
+ "skin_target": null,
+ "_skin_target": "e.g. {\"hue\": [11, 14], \"sat\": [0.30, 0.38]} measured on a frame the host approved as 'natural'. null = skin is measured but not judged.",
+ "text_behind": {
+  "number_rgb": [0.95, 0.75, 0.20],
+  "caption_rgb": [0.16, 0.17, 0.19],
+  "font": "Impact",
+  "font_file": "C:\\Windows\\Fonts\\impact.ttf",
+  "center": [0.25, 0.66],
+  "size": 0.22
+ },
+ "_text_behind": "Key numbers shown on the wall behind the host. Colors are 0-1 RGB; center is x, y (0-1, y up) of the number; pick a spot of empty wall beside the host's head."
+}

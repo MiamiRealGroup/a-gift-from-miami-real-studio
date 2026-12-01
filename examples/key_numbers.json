@@ -1,0 +1,7 @@
+{
+ "_help": "Key numbers shown as text BEHIND the host (pipeline/resolve/text_behind.py). [start timeline seconds (just before the word), NUMBER, CAPTION, optional end seconds]. Default hold 4 s. First mention of each number only.",
+ "en": [
+  [12.5, "48%", "OF VIEWERS"],
+  [65.5, "2X", "FASTER", 69.0]
+ ]
+}

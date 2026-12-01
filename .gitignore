@@ -1,0 +1,28 @@
+# Media and big working files stay OUT of git (each computer keeps its own copies)
+RAW VIDEOS/
+ROLL B/
+REFERENCE VIDEOS/
+AUDIO MASTERS/
+EXPORTS/
+_work/
+
+# never commit media anywhere in the tree
+*.mp4
+*.mov
+*.MP4
+*.MOV
+*.wav
+*.mxf
+*.braw
+*.jpg
+*.png
+
+# local / private
+.claude/settings.local.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# the public copy is its own separate repository
+PUBLIC VERSION/

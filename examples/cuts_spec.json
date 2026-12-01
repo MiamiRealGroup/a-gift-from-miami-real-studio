@@ -1,0 +1,12 @@
+{
+ "_help": "Anchors are [word, approx_seconds_in_raw]. Each cut removes from the start of the first word up to the start of the second word (that word is kept).",
+ "en": {
+  "start": ["Today", 3.2],
+  "end": ["subscribe", 412.0],
+  "end_pad": 0.3,
+  "cuts": [
+   [["The", 85.4], ["The", 92.1], "retake: stumbled on the first line"],
+   [["Sorry", 140.0], ["Prices", 146.5], "aside to the crew"]
+  ]
+ }
+}
